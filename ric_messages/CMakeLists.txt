@@ -15,6 +15,11 @@ find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   # Messages and Services go here
+  "msg/LLMAudioResponse.msg"
+  "srv/LLMAudioRequest.srv"
+  "srv/LLMTextRequest.srv"
+  "srv/LLMUpdateExhibitContext.srv"
+  "srv/LLMUpdateExhibitList.srv"
 )
 
 if(BUILD_TESTING)
