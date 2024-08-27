@@ -15,11 +15,13 @@ find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   # Messages and Services go here
-  "msg/LLMAudioResponse.msg"
-  "srv/LLMAudioRequest.srv"
-  "srv/LLMTextRequest.srv"
-  "srv/LLMUpdateExhibitContext.srv"
-  "srv/LLMUpdateExhibitList.srv"
+  "msg/llm/LLMAudioResponse.msg"
+  "srv/llm/LLMAudioRequest.srv"
+  "srv/llm/LLMTextRequest.srv"
+  "srv/llm/LLMUpdateExhibitContext.srv"
+  "srv/llm/LLMUpdateExhibitList.srv"
+  "srv/microphone/GetMicrophoneState.srv"
+  "srv/microphone/ToggleMicrophone.srv"
 )
 
 if(BUILD_TESTING)
