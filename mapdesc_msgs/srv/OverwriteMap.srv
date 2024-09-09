@@ -1,0 +1,4 @@
+# map as yaml-string
+string map
+---
+bool success
