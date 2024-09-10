@@ -7,11 +7,15 @@ endif()
 
 # find dependencies
 find_package(ament_cmake REQUIRED)
-# uncomment the following section in order to fill in
-# further dependencies manually.
-# find_package(<dependency> REQUIRED)
+
+find_package(std_msgs REQUIRED)
+find_package(diagnostic_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
+find_package(builtin_interfaces REQUIRED)
+find_package(rclcpp REQUIRED)
 
 find_package(rosidl_default_generators REQUIRED)
+ament_export_dependencies(rosidl_default_runtime)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   # Messages and Services go here
@@ -22,7 +26,30 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/llm/LLMUpdateExhibitList.srv"
   "srv/microphone/GetMicrophoneState.srv"
   "srv/microphone/ToggleMicrophone.srv"
+  "msg/Area.msg"
+  "msg/Dimension.msg"
+  "msg/LaneEdge.msg"
+  "msg/LaneGraph.msg"
+  "msg/LaneNode.msg"
+  "msg/Marker.msg"
+  "msg/MeshBox.msg"
+  "srv/AddArea.srv"
+  "srv/ListArea.srv"
+  "srv/RemoveArea.srv"
+  "srv/UpdateArea.srv"
+  "srv/AddLane.srv"
+  "srv/ListLane.srv"
+  "srv/RemoveLane.srv"
+  "srv/UpdateLane.srv"
+  "srv/AddMarker.srv"
+  "srv/ListMarker.srv"
+  "srv/RemoveMarker.srv"
+  "srv/UpdateMarker.srv"
+  "srv/OverwriteMap.srv"
+  "srv/GoToMarker.srv"
+  DEPENDENCIES diagnostic_msgs std_msgs geometry_msgs
 )
+
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
