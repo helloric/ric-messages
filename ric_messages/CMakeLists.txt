@@ -18,6 +18,14 @@ find_package(rosidl_default_generators REQUIRED)
 ament_export_dependencies(rosidl_default_runtime)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
+  # Messages and Services go here
+  "msg/llm/LLMAudioResponse.msg"
+  "srv/llm/LLMAudioRequest.srv"
+  "srv/llm/LLMTextRequest.srv"
+  "srv/llm/LLMUpdateExhibitContext.srv"
+  "srv/llm/LLMUpdateExhibitList.srv"
+  "srv/microphone/GetMicrophoneState.srv"
+  "srv/microphone/ToggleMicrophone.srv"
   "msg/Area.msg"
   "msg/Dimension.msg"
   "msg/LaneEdge.msg"
