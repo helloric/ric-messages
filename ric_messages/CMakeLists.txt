@@ -26,6 +26,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/llm/LLMUpdateExhibitList.srv"
   "srv/microphone/GetMicrophoneState.srv"
   "srv/microphone/ToggleMicrophone.srv"
+  "msg/audio/PlayAudio.msg"
   "msg/Area.msg"
   "msg/Dimension.msg"
   "msg/LaneEdge.msg"
