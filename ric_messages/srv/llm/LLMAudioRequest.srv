@@ -1,0 +1,6 @@
+string b64audio # Base64-Encoded Audio Message
+bool auto_play
+---
+LLMAudioResponse[] audio
+int8 diff_valence
+int8 diff_arousal
